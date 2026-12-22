@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Farah-bldn/Portfolio/main/Farah_Belaidouni.png" alt="Farah Belaidouni" width="320" />
+# Farah Belaidouni
 
 ### 🌸 Data & AI Engineer — Dassault Systèmes · MIAGE Dauphine PSL 🌸
 
