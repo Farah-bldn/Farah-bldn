@@ -13,7 +13,7 @@
 - 🎀 **Data & AI Engineer (Apprentice) @ Dassault Systèmes** — R&D Customer Strategic Partnerships, Process & Operations Transformation: operational & strategic dashboards, data pipelines, AI validation for reliability
 - 🎓 **MIAGE @ Université Paris Dauphine-PSL** · Computer Science @ **Sorbonne Université (Jussieu)**
 - 🧠 I build **useful data & AI to help decide**: dashboards, pipelines, NLP, ML
-- 📓 My signature: a **pink planner universe** — Fajr & gentle discipline, flowers that open when I check a box 🌸 *Douce dans la forme, rigoureuse dans le fond* (soft in form, rigorous in substance)
+- 🌸 My signature: *douce dans la forme, rigoureuse dans le fond* — soft in form, rigorous in substance, with a discreet floral motif
 - 🎬 Featured: [Ciné-Cloud](https://github.com/Farah-bldn/cinecloud) · 🧁 [CookAlgo](https://github.com/Farah-bldn/CookAlgo) · 🎀 [Portfolio](https://farah-bldn.github.io/Port/)
 
 ## 💌 Connect with me
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-> *« Douce dans la forme, rigoureuse dans le fond — une fleur s'ouvre à chaque case cochée. »* 🌸
+> *« Douce dans la forme, rigoureuse dans le fond — de la data et de l'IA utiles pour décider. »* 🌸
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F7A8B8&height=110&section=footer" alt="footer" />
 
